@@ -206,6 +206,30 @@
       "description": "Nighttime radiance from a VIIRS Day/Night Band join."
     },
     {
+      "id": "sunElevation",
+      "domain": "dark-sky",
+      "unit": "deg",
+      "description": "Solar altitude angle at the observation time and place. Negative values are below the horizon."
+    },
+    {
+      "id": "moonElevation",
+      "domain": "dark-sky",
+      "unit": "deg",
+      "description": "Lunar altitude angle at the observation time and place. Negative values are below the horizon."
+    },
+    {
+      "id": "moonIllumination",
+      "domain": "dark-sky",
+      "unit": "1",
+      "description": "Illuminated fraction of the lunar disk (0–1)."
+    },
+    {
+      "id": "galacticZenithDistance",
+      "domain": "dark-sky",
+      "unit": "deg",
+      "description": "Angular distance from zenith to the galactic center."
+    },
+    {
       "id": "precipAnomaly",
       "domain": "climate",
       "unit": "%",

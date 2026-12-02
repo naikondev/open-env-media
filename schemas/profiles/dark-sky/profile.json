@@ -6,11 +6,22 @@
   "requiredResources": ["deployments", "media", "observations"],
   "recommendedResources": ["measurements", "contextJoins"],
   "observationTypes": ["lightPollution"],
-  "measurementTypes": ["sqm", "bortleClass", "limitingMagnitude", "viirsRadiance"],
+  "measurementTypes": [
+    "sqm",
+    "bortleClass",
+    "limitingMagnitude",
+    "viirsRadiance",
+    "sunElevation",
+    "moonElevation",
+    "moonIllumination",
+    "galacticZenithDistance"
+  ],
   "recommendedContextDatasets": ["viirs-dnb"],
   "notes": [
     "Record SQM in mag/arcsec2 with measurementType=sqm.",
     "Bortle class uses measurementScheme=bortle and measurementValue 1–9.",
-    "Calibrated RAW files should be listed as mediaRole=raw with calibrationTarget when a meter or card is used."
+    "Calibrated RAW files should be listed as mediaRole=raw with calibrationTarget when a meter or card is used.",
+    "sunElevation, moonElevation, moonIllumination, and galacticZenithDistance are ephemeris-derived model outputs (measurementSource=modelOutput), not in-situ SQM or Bortle readings.",
+    "For those model outputs, set dataset_id and dataset_version to the ephemeris library used (for example astronomy-engine)."
   ]
 }
